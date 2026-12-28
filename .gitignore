@@ -1,1 +1,8 @@
-__pycache__/\n*.py[cod]\n.DS_Store\nThumbs.db\ndist/\nbuild/\n.coverage\n.pytest_cache/\n
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+dist/
+build/
+.coverage
+.pytest_cache/
