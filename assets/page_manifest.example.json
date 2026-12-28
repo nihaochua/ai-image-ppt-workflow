@@ -1,0 +1,33 @@
+{
+  "project": "示例项目",
+  "aspect_ratio": "16:9",
+  "output_size": [1920, 1080],
+  "pages": [
+    {
+      "id": "P01",
+      "type": "cover",
+      "title": "封面标题",
+      "headline": "一句话核心结论或副标题",
+      "content": ["需要出现在页面上的完整文字"],
+      "data": ["不得出错的数据与单位"],
+      "assets": ["C:/absolute/path/to/asset.png"],
+      "reference": "C:/absolute/path/to/reference.jpg",
+      "image": "P01.png",
+      "notes": "本页演讲者备注。",
+      "status": "pending"
+    },
+    {
+      "id": "P02",
+      "type": "content",
+      "title": "内容页标题",
+      "headline": "本页一句话结论",
+      "content": ["第一组文字", "第二组文字"],
+      "data": ["关键数字及其含义"],
+      "assets": [],
+      "reference": "C:/absolute/path/to/reference2.jpg",
+      "image": "P02.png",
+      "notes": "本页演讲者备注。",
+      "status": "pending"
+    }
+  ]
+}
